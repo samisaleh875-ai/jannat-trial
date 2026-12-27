@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جنة القرءان — الموسوعة الإسلامية الشاملة</title>
+<meta name="description" content="جنة القرءان — نسخة معاينة مستقلة">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="brand/icon-192.png">
+<style>
+@font-face{font-family:'AmiriJQ';src:url('fonts/sub-amiri-arabic-700.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'PlexAr';src:url('fonts/sub-plex-arabic-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PlexAr';src:url('fonts/sub-plex-arabic-600.woff2') format('woff2');font-weight:600;font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#04121f;color:#eaf0f8;font-family:'PlexAr',system-ui,'Segoe UI',Tahoma,sans-serif;line-height:1.7}
+a{color:#e9c979;text-decoration:none}
+img{max-width:100%}
+.jp-top{background:linear-gradient(180deg,#081f36,#04101f);border-bottom:1px solid rgba(201,162,74,.35)}
+.jp-top-in{max-width:1180px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.jp-brand{display:flex;align-items:center;gap:10px;order:1}
+.jp-brand img{width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,162,74,.6)}
+.jp-brand b{display:block;font-family:'AmiriJQ',serif;font-size:22px;color:#f7e3b0;line-height:1.2}
+.jp-brand small{display:block;font-size:11px;color:#cbd8e6}
+.jp-search{order:2;flex:1 1 260px;display:flex;align-items:center;gap:8px;background:#0a2340;border:1px solid rgba(201,162,74,.4);border-radius:12px;padding:6px 10px;min-width:0}
+.jp-search input{flex:1 1 auto;min-width:0;background:transparent;border:0;color:#eaf0f8;font-family:inherit;font-size:14px;outline:none}
+.jp-search input::placeholder{color:#9fb3c8}
+.jp-search button{background:#c9a24a;color:#04121f;border:0;border-radius:9px;padding:6px 12px;font-family:inherit;font-weight:600;cursor:pointer}
+.jp-bar{max-width:1180px;margin:0 auto;padding:8px 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.jp-bar a{background:#0a2340;border:1px solid rgba(201,162,74,.35);border-radius:999px;padding:7px 14px;font-size:13px;color:#f3e2b6}
+.jp-main{max-width:1100px;margin:0 auto;padding:0 12px 24px}
+.jp-hero{margin:14px 0 0;border:1px solid rgba(201,162,74,.5);border-radius:16px;overflow:hidden;background:#071a2e}
+.jp-hero img{display:block;width:100%;height:auto}
+.jp-intro{text-align:center;padding:20px 8px 4px}
+.jp-intro h1{margin:0 0 8px;font-family:'AmiriJQ',serif;font-size:clamp(26px,4.6vw,48px);color:#f7e3b0;line-height:1.25}
+.jp-intro p{margin:0 auto;max-width:780px;font-size:clamp(13.5px,1.6vw,17px);color:#dbe6f3}
+.jp-stats{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0 8px;padding:0}
+.jp-stats li{background:linear-gradient(180deg,#0a2340,#071a2e);border:1px solid rgba(201,162,74,.45);border-radius:14px;padding:14px 6px;text-align:center}
+.jp-stats b{display:block;font-size:clamp(18px,2.7vw,28px);color:#f7e3b0;line-height:1.2}
+.jp-stats span{display:block;margin-top:3px;font-size:clamp(11px,1.3vw,13px);color:#cbd8e6}
+.jp-emblem{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px 0 12px}
+.jp-emblem .ring{width:72px;height:72px;border-radius:50%;border:2px solid rgba(201,162,74,.75);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#0d2b4c,#061525);flex:0 0 auto}
+.jp-emblem .ring img{width:46px;height:46px;border-radius:50%}
+.jp-emblem h2{margin:0;font-family:'AmiriJQ',serif;font-size:clamp(20px,2.8vw,30px);color:#f7e3b0}
+.jp-doors{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 26px;padding:0}
+.door{display:flex;flex-direction:column;background:#0a2340;border:1px solid rgba(201,162,74,.4);border-radius:14px;overflow:hidden}
+.door:hover{border-color:#e9c979}
+.dimg{display:block;aspect-ratio:4/3;overflow:hidden}
+.door img{width:100%;height:100%;object-fit:cover;display:block}
+.dt{display:block;padding:9px 6px;text-align:center;font-size:13.5px;font-weight:600;color:#f3e2b6;background:rgba(4,18,31,.7)}
+.jp-foot{background:linear-gradient(180deg,#0a2340,#04121f);border-top:2px solid #c9a24a;padding:22px 14px 18px;text-align:center;color:#f3e2b6;margin-top:10px}
+.jp-foot .sad{font-size:15px;color:#e9c979;font-weight:600;margin:0 0 6px}
+.jp-foot .cr{font-size:12.5px;color:#d8c9a4;margin:0 0 14px}
+.jp-foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:760px;margin:0 auto 14px}
+.jp-foot nav a{border:1px solid rgba(201,162,74,.55);border-radius:999px;padding:8px 14px;font-size:13px;color:#f3e2b6;background:rgba(9,30,54,.6)}
+.jp-cnt{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;font-size:12.5px;color:#d8c9a4;border-top:1px solid rgba(201,162,74,.3);padding-top:12px;max-width:760px;margin:0 auto}
+.jp-cnt b{color:#f3e2b6}
+@media(max-width:820px){.jp-doors{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+ .jp-top-in{padding:9px 10px;gap:8px}
+ .jp-brand b{font-size:19px}
+ .jp-brand small{font-size:10.5px}
+ .jp-search{order:3;flex:1 1 100%}
+ .jp-stats{grid-template-columns:repeat(2,1fr);gap:8px}
+ .jp-intro{padding:16px 4px 2px}
+ .jp-emblem{margin:18px 0 10px}
+ .jp-doors{gap:8px}
+ .dt{font-size:12.5px;padding:8px 4px}
+}
+</style>
+</head><body>
+<header class="jp-top"><div class="jp-top-in">
+  <a class="jp-brand" href="./"><img src="brand/icon-192.png" alt="" width="44" height="44"><span><b>جنة القرءان</b><small>الموسوعة الإسلامية الشاملة</small></span></a>
+  <form class="jp-search" action="https://samisaleh875-ai.github.io/search.html" method="get"><input type="search" name="q" placeholder="ابحث في الموسوعة..." aria-label="ابحث في الموسوعة"><button type="submit">بحث</button></form>
+</div></header>
+<nav class="jp-bar" aria-label="أدوات سريعة"><a href="https://samisaleh875-ai.github.io/prayer-times/">مواقيت الصلاة</a><a href="https://samisaleh875-ai.github.io/quran/">ختمة القرآن</a><a href="https://samisaleh875-ai.github.io/favorites/">المفضلة</a><a href="https://samisaleh875-ai.github.io/quran/">آخر قراءة</a><a href="https://samisaleh875-ai.github.io/sections/">الأقسام</a></nav>
+<main class="jp-main">
+  <figure class="jp-hero"><img src="brand/design.webp" alt="تصميم واجهة جنة القرءان" width="1536" height="1024" fetchpriority="high" decoding="async"></figure>
+  <section class="jp-intro"><h1>جنة القرءان</h1><p>الموسوعة الإسلامية الشاملة — القرآن والتفسير والحديث والفتاوى والمكتبة والسيرة، في مكان واحد.</p></section>
+  <ul class="jp-stats"><li><b>١١٤</b><span>سورة</span></li><li><b>٦٢٣٦</b><span>آية</span></li><li><b>٢٤٦</b><span>قارئ</span></li><li><b>١٨</b><span>بابًا</span></li></ul>
+  <div class="jp-emblem"><span class="ring"><img src="brand/icon-192.png" alt="" width="46" height="46"></span><h2>أبواب الموسوعة</h2></div>
+  <div class="jp-doors"><a class="door" href="https://samisaleh875-ai.github.io/quran/"><span class="dimg"><img src="cards-img/quran.webp" alt="القرآن الكريم" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">القرآن الكريم</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/tafsir/"><span class="dimg"><img src="cards-img/tafsir.webp" alt="التفسير" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">التفسير</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/hadith/"><span class="dimg"><img src="cards-img/hadith.webp" alt="الحديث الشريف" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">الحديث الشريف</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/ulama/"><span class="dimg"><img src="cards-img/ulama.webp" alt="موسوعة العلماء" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">موسوعة العلماء</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/adhkar/"><span class="dimg"><img src="cards-img/adhkar.webp" alt="الأذكار والرقية" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">الأذكار والرقية</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/prayer-times/"><span class="dimg"><img src="cards-img/prayer.webp" alt="مواقيت الصلاة" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">مواقيت الصلاة</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/radio/"><span class="dimg"><img src="cards-img/radio.webp" alt="إذاعة القرآن" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">إذاعة القرآن</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/seera/"><span class="dimg"><img src="cards-img/seera.webp" alt="السيرة النبوية" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">السيرة النبوية</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/maktaba/"><span class="dimg"><img src="cards-img/maktaba.webp" alt="المكتبة الإسلامية" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">المكتبة الإسلامية</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/kids/"><span class="dimg"><img src="cards-img/kids.webp" alt="ركن الأطفال" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">ركن الأطفال</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/muraja3a/"><span class="dimg"><img src="cards-img/tasmi3.webp" alt="التسميع الصوتي" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">التسميع الصوتي</span></a>
+<a class="door" href="https://samisaleh875-ai.github.io/sections/"><span class="dimg"><img src="cards-img/qa.webp" alt="كل الأقسام" width="320" height="240" loading="lazy" decoding="async"></span><span class="dt">كل الأقسام</span></a></div>
+</main>
+<footer class="jp-foot">
+  <p class="sad">صدقة جارية عن سامي صالح ووالديه وإخوته، تقبل الله منهم.</p>
+  <p class="cr">© ٢٠٢٦ سامي صالح — جميع الحقوق محفوظة</p>
+  <nav><a href="https://samisaleh875-ai.github.io/about">عن الموقع</a><a href="https://samisaleh875-ai.github.io/contact.html">اتصل بنا</a><a href="https://samisaleh875-ai.github.io/copyright.html">حقوق الملكية</a><a href="https://samisaleh875-ai.github.io/privacy.html">الخصوصية</a><a href="https://samisaleh875-ai.github.io/terms.html">الشروط</a><a href="https://samisaleh875-ai.github.io/app/">التطبيق</a></nav>
+  <div class="jp-cnt"><span>زائر <b>٨٠٣</b></span><span>اليوم <b>١</b></span><span>تحميل <b>٥٧</b></span><span>آخر تحديث <b>03:52</b></span></div>
+</footer>
+</body></html>
