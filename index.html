@@ -234,9 +234,12 @@ footer{margin:32px 0 0;padding:26px 0 84px;text-align:center;border-top:1px soli
 .nav4 button:hover,.nav4 button:focus-visible{transform:translateY(-2px);border-color:var(--line2);box-shadow:0 0 24px -10px var(--gold)}
 .nav4 svg{stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:620px){
- .nav4{flex-direction:row;inset-inline-end:auto;inset-inline-start:50%;transform:translateX(50%);bottom:12px}
- .nav4 button{width:38px;height:38px;border-radius:11px}
- footer{padding-bottom:74px}
+ .nav4{flex-direction:row;inset-inline-start:auto;inset-inline-end:10px;transform:none;bottom:10px;gap:2px;
+  padding:5px;border:1px solid var(--line);border-radius:14px;background:rgba(5,15,32,.66);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 12px 26px -16px #000}
+ .nav4 button{width:34px;height:34px;border-radius:9px;border:0;background:transparent;box-shadow:none}
+ .nav4 button:hover,.nav4 button:focus-visible{background:rgba(233,196,111,.14);transform:none}
+ footer{padding-bottom:76px}
 }
 
 /* ===== الألوان ===== */
