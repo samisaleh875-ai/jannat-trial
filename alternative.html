@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#071a35">
+<title>تصميم بديل | القرءان الكريم وعلومه</title>
+<meta name="description" content="واجهة تجريبية جديدة للموسوعة الإسلامية، تضم الأبواب الموجودة في الموقع وروابطها الفعلية فقط.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تصميم بديل | القرءان الكريم وعلومه">
+<meta property="og:description" content="تجربة رقمية لأبواب القرءان والعبادة والمعرفة الإسلامية.">
+<meta property="og:image" content="brand/design.webp">
+<link rel="icon" href="brand/icon-192.png">
+<style>
+@font-face{font-family:QuranUI;src:url("fonts/sub-plex-arabic-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:QuranUI;src:url("fonts/sub-plex-arabic-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:QuranDisplay;src:url("fonts/sub-amiri-arabic-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#06162d;--bg2:#091f3d;--panel:rgba(12,34,62,.82);--panel2:#0d294b;--ink:#f5f7fb;--muted:#b3c4d8;--gold:#e7c16f;--gold2:#ffe8aa;--line:rgba(231,193,111,.22);--blue:#5ca6e8;--shadow:0 22px 60px rgba(0,0,0,.28);--radius:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 82% -10%,rgba(39,103,158,.32),transparent 42%),radial-gradient(ellipse at 4% 32%,rgba(231,193,111,.10),transparent 32%),linear-gradient(180deg,#071a35 0%,#06152b 55%,#081c35 100%);color:var(--ink);font-family:QuranUI,system-ui,sans-serif;font-size:17px;line-height:1.75}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;background-image:linear-gradient(30deg,transparent 48%,rgba(231,193,111,.11) 49%,transparent 50%),linear-gradient(150deg,transparent 48%,rgba(231,193,111,.08) 49%,transparent 50%);background-size:68px 68px}
+a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}img{max-width:100%}
+.wrap{width:min(1240px,calc(100% - 36px));margin:auto}
+.top{position:sticky;top:8px;z-index:20;margin:10px auto 0;width:min(1240px,calc(100% - 22px));border:1px solid var(--line);border-radius:20px;background:rgba(5,19,39,.82);backdrop-filter:blur(18px);box-shadow:0 12px 38px rgba(0,0,0,.22)}
+.topin{min-height:70px;display:flex;align-items:center;gap:16px;padding:10px 16px}
+.brand{display:flex;align-items:center;gap:10px;min-width:205px}
+.brand img{width:43px;height:43px;border-radius:14px;object-fit:cover;border:1px solid var(--line)}
+.brand strong{display:block;font-family:QuranDisplay,serif;font-size:21px;color:var(--gold2);line-height:1.25}
+.brand small{display:block;color:var(--muted);font-size:12px}
+.search{height:44px;display:flex;align-items:center;gap:10px;flex:1;min-width:130px;border:1px solid var(--line);border-radius:14px;background:rgba(1,12,27,.56);padding:0 13px}
+.search svg{width:19px;height:19px;stroke:var(--gold);fill:none;stroke-width:1.8;flex:none}
+.search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font-size:15px}
+.search input::placeholder{color:#9db1c9}
+.actions{display:flex;align-items:center;gap:7px}
+.iconbtn{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:13px;background:rgba(15,43,74,.8);color:var(--gold2)}
+.iconbtn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7}
+.app-link{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid rgba(231,193,111,.48);border-radius:13px;color:var(--gold2);font-weight:600;font-size:14px;background:rgba(231,193,111,.09)}
+.hero{position:relative;margin:22px auto 0;min-height:410px;display:grid;grid-template-columns:1fr 1.08fr;gap:20px;align-items:stretch}
+.hero-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:34px 32px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,rgba(12,39,70,.96),rgba(7,23,45,.94));box-shadow:var(--shadow);overflow:hidden}
+.hero-copy:after{content:"۞";position:absolute;left:-26px;bottom:-96px;font-family:serif;font-size:270px;color:rgba(231,193,111,.055);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:14px;font-weight:600}
+.eyebrow:before{content:"";width:24px;height:1px;background:var(--gold)}
+h1{font-family:QuranDisplay,serif;font-size:clamp(34px,4.2vw,58px);line-height:1.28;margin:14px 0 8px;color:var(--gold2)}
+.hero-sub{font-size:clamp(17px,2vw,21px);font-weight:600;color:#f1f5fa;max-width:620px}
+.hero-desc{max-width:600px;color:var(--muted);margin:12px 0 20px;font-size:16px;line-height:2}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:9px 19px;border-radius:13px;font-weight:600;font-size:15px}
+.btn.primary{background:linear-gradient(135deg,#f3d995,#d9ae56);color:#1d2430;box-shadow:0 12px 28px rgba(207,163,73,.19)}
+.btn.secondary{border:1px solid rgba(231,193,111,.5);background:rgba(231,193,111,.07);color:var(--gold2)}
+.hero-art{position:relative;min-height:410px;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#0c2441;box-shadow:var(--shadow)}
+.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,13,27,.48),transparent 60%),linear-gradient(90deg,rgba(5,18,36,.12),rgba(5,18,36,.03))}
+.art-label{position:absolute;z-index:1;bottom:18px;right:20px;left:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:white}
+.art-label b{font-family:QuranDisplay,serif;font-size:21px}
+.art-label span{font-size:12px;color:#e6edf7}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 0}
+.stat{display:flex;align-items:center;gap:13px;padding:14px 16px;border:1px solid var(--line);border-radius:17px;background:rgba(11,34,60,.72)}
+.stat b{font-size:23px;color:var(--gold2);font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted)}
+.utility{display:grid;grid-template-columns:1.1fr 2fr;gap:12px;margin:14px 0 0}
+.clockbox,.quickbox{border:1px solid var(--line);border-radius:19px;background:var(--panel);padding:15px 18px}
+.clockbox{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.clockbox small{display:block;color:var(--muted);font-size:13px}
+.clock{font-size:28px;color:var(--gold2);font-weight:600;direction:ltr;font-variant-numeric:tabular-nums}
+.date{font-size:13px;color:var(--muted)}
+.quickbox{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.quick{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:72px;border-radius:12px;color:#eaf0f8;font-size:14px;text-align:center}
+.quick:hover{background:rgba(231,193,111,.09)}
+.quick svg{width:23px;height:23px;stroke:var(--gold);fill:none;stroke-width:1.7}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:38px 0 15px}
+.section-head h2{font-family:QuranDisplay,serif;font-size:30px;color:var(--gold2);margin:0;line-height:1.3}
+.section-head p{margin:5px 0 0;color:var(--muted);font-size:15px}
+.count{color:var(--gold);font-size:14px;white-space:nowrap}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:2px 1px 12px;scrollbar-width:thin}
+.filter{flex:none;border:1px solid var(--line);border-radius:999px;background:rgba(11,33,59,.72);color:#dce7f5;padding:8px 15px;font-size:14px}
+.filter[aria-pressed=true]{background:rgba(231,193,111,.17);border-color:rgba(231,193,111,.66);color:var(--gold2)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid rgba(151,181,214,.17);border-radius:18px;background:linear-gradient(150deg,rgba(16,43,73,.96),rgba(8,26,49,.98));box-shadow:0 12px 28px rgba(0,0,0,.13);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(231,193,111,.54);box-shadow:0 18px 38px rgba(0,0,0,.24)}
+.card[hidden]{display:none!important}
+.thumb{position:relative;height:140px;overflow:hidden;background:linear-gradient(135deg,#183b61,#0b203b)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.card:hover .thumb img{transform:scale(1.045)}
+.thumb:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(3,13,26,.48),transparent)}
+.cardbody{display:flex;align-items:center;gap:10px;padding:13px 14px 15px;min-height:93px}
+.cicon{width:37px;height:37px;display:grid;place-items:center;flex:none;border-radius:12px;background:rgba(231,193,111,.10);color:var(--gold2);font-size:17px;border:1px solid var(--line)}
+.cardtext{min-width:0;flex:1}
+.cardtext b{display:block;color:#f5f7fb;font-size:16px;font-weight:600;line-height:1.45}
+.cardtext small{display:block;margin-top:4px;color:#aebfd3;font-size:12px;line-height:1.55}
+.status{flex:none;border:1px solid rgba(231,193,111,.45);background:rgba(231,193,111,.10);color:var(--gold2);border-radius:999px;padding:4px 8px;font-size:11px}
+.arrow{color:var(--gold);font-size:20px;flex:none}
+.empty{display:none;text-align:center;color:var(--muted);padding:28px;border:1px dashed var(--line);border-radius:16px}
+.empty.show{display:block}
+.footer{margin:42px auto 22px;padding:22px 18px;border:1px solid var(--line);border-radius:20px;background:rgba(7,24,45,.82);text-align:center}
+.footer .sadaqa{font-family:QuranDisplay,serif;font-size:19px;color:var(--gold2);margin:0 0 8px}
+.footer small{color:var(--muted);font-size:13px}
+.footerlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:9px 18px;margin-top:15px}
+.footerlinks a{color:#cbd8e8;font-size:13px}
+.footerlinks a:hover{color:var(--gold2)}
+@media(max-width:980px){.hero{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.brand{min-width:175px}.app-link span{display:none}}
+@media(max-width:720px){.wrap{width:calc(100% - 24px)}.top{width:calc(100% - 14px);top:4px}.topin{gap:9px;padding:9px}.brand{min-width:0;flex:1}.brand img{width:38px;height:38px}.brand strong{font-size:18px}.brand small{font-size:10px}.search{order:3;flex-basis:100%;height:42px}.actions{margin-inline-start:auto}.app-link{display:none}.hero{grid-template-columns:1fr;gap:10px;margin-top:12px}.hero-art{min-height:230px;order:-1}.hero-copy{padding:22px 20px}.hero-desc{font-size:15px;margin:9px 0 15px}.stats{grid-template-columns:repeat(2,1fr);gap:8px}.stat{padding:11px 12px}.stat b{font-size:21px}.utility{grid-template-columns:1fr;gap:8px}.clockbox{padding:12px 15px}.quickbox{padding:9px 5px;grid-template-columns:repeat(5,minmax(0,1fr))}.quick{font-size:12px;min-height:68px}.section-head{margin:30px 0 12px;align-items:start}.section-head h2{font-size:26px}.section-head p{font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.thumb{height:112px}.cardbody{gap:7px;padding:10px 9px;min-height:88px}.cicon{width:31px;height:31px;border-radius:10px;font-size:15px}.cardtext b{font-size:14px}.cardtext small{font-size:11px}.status{font-size:10px;padding:3px 6px}.arrow{font-size:17px}.footer{margin-top:30px;padding:18px 12px}}
+@media(max-width:380px){body{font-size:16px}.brand strong{font-size:16px}.iconbtn{width:38px;height:38px}.thumb{height:98px}.cardbody{padding:9px 7px}.cardtext b{font-size:13px}.cardtext small{font-size:10px}.cicon{width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Alternative concept: immersive editorial observatory */
+:root{--bg:#050f20;--bg2:#0b1d31;--panel:rgba(10,27,45,.9);--panel2:#102a40;--ink:#f7f4ec;--muted:#b8c1c8;--gold:#c9a45b;--gold2:#f0dca8;--line:rgba(201,164,91,.28);--radius:12px}
+body{background:#050f20;background-image:radial-gradient(ellipse at 50% 0%,#17334a 0%,#071729 48%,#050f20 100%);font-size:17px}
+body:before{opacity:.10;background-image:radial-gradient(rgba(201,164,91,.35) .7px,transparent .7px);background-size:22px 22px}
+.wrap{width:min(1320px,calc(100% - 42px))}
+.top{width:min(1320px,calc(100% - 24px));border-radius:9px;background:rgba(4,15,28,.92);border-color:rgba(201,164,91,.3)}
+.topin{min-height:76px;padding:11px 20px}
+.brand img{border-radius:50%;border:1px solid var(--gold)}
+.brand strong{font-size:20px;letter-spacing:.2px}
+.search{border-radius:8px;background:#091b2c}
+.iconbtn{border-radius:8px;background:#10283c}
+.app-link{border-radius:8px;background:#c9a45b;color:#101b27;border:0}
+.hero{display:block;position:relative;min-height:450px;margin-top:18px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#10243a}
+.hero-art{position:absolute;inset:0;min-height:0;border:0;border-radius:0;box-shadow:none}
+.hero-art img{object-position:center 43%;filter:saturate(.78) brightness(.75)}
+.hero-art:after{background:linear-gradient(90deg,rgba(4,14,27,.94) 0%,rgba(4,14,27,.72) 45%,rgba(4,14,27,.10) 100%),linear-gradient(0deg,rgba(4,14,27,.5),transparent 55%)}
+.hero-copy{position:relative;z-index:2;width:min(650px,62%);min-height:450px;padding:48px 42px;border:0;border-radius:0;background:transparent;box-shadow:none;justify-content:center}
+.hero-copy:after{content:"";display:none}
+.eyebrow{font-size:13px;letter-spacing:1px}
+h1{font-size:clamp(38px,5vw,66px);text-shadow:0 3px 20px rgba(0,0,0,.35)}
+.hero-sub{font-size:20px}
+.hero-desc{font-size:17px;color:#d0d7dc}
+.btn{border-radius:7px;min-height:48px}
+.btn.primary{background:#c9a45b;color:#101a26;box-shadow:none}
+.btn.secondary{background:rgba(5,17,30,.45);border-color:rgba(240,220,168,.65)}
+.stats{gap:0;margin-top:14px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0a1b2c}
+.stat{border:0;border-left:1px solid var(--line);border-radius:0;background:transparent;padding:15px 18px;justify-content:center}
+.stat:last-child{border-left:0}
+.stat b{font-family:QuranDisplay,serif;font-size:28px}
+.stat span{font-size:13px}
+.utility{grid-template-columns:.85fr 2.15fr;margin-top:14px}
+.clockbox,.quickbox{border-radius:9px;background:#0a1b2c;border-color:var(--line)}
+.clockbox{padding:14px 20px}
+.clock{font-family:QuranDisplay,serif;font-size:32px}
+.quick{border-radius:6px;font-weight:600}
+.quick:hover{background:rgba(201,164,91,.12);color:var(--gold2)}
+.section-head{margin:46px 0 17px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.section-head h2{font-size:34px}
+.section-head p{font-size:15px}
+.count{border:1px solid var(--line);padding:5px 11px;border-radius:5px}
+.filters{gap:7px;padding-bottom:14px}
+.filter{border-radius:6px;background:#0a1b2c;border-color:rgba(201,164,91,.2);padding:9px 16px}
+.filter[aria-pressed=true]{background:#c9a45b;color:#101a26;border-color:#c9a45b}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.card{display:grid;grid-template-columns:142px minmax(0,1fr);min-height:116px;border-radius:9px;border-color:rgba(201,164,91,.19);background:#0b1d30;box-shadow:none}
+.card:hover{transform:translateY(-2px);border-color:rgba(201,164,91,.65);box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.thumb{height:100%;min-height:116px}
+.thumb:after{inset:0;background:linear-gradient(90deg,rgba(4,15,27,.2),transparent)}
+.cardbody{padding:13px 12px;min-height:116px}
+.cicon{border-radius:7px;background:rgba(201,164,91,.12);border-color:rgba(201,164,91,.28)}
+.cardtext b{font-size:17px}
+.cardtext small{font-size:13px}
+.status{border-radius:5px}
+.footer{border-radius:9px;background:#091a2b}
+.footer .sadaqa{font-size:21px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-copy{width:72%}}
+@media(max-width:720px){
+ .wrap{width:calc(100% - 20px)}.top{width:calc(100% - 12px)}.topin{padding:8px 10px}
+ .hero{min-height:450px;margin-top:12px}.hero-art{min-height:0}.hero-art img{object-position:58% center}
+ .hero-art:after{background:linear-gradient(0deg,rgba(4,14,27,.98) 0%,rgba(4,14,27,.80) 52%,rgba(4,14,27,.18) 100%)}
+ .hero-copy{width:100%;min-height:450px;padding:25px 20px;justify-content:end}
+ h1{font-size:39px}.hero-sub{font-size:18px}.hero-desc{font-size:15px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .stat{border-bottom:1px solid var(--line);border-left:1px solid var(--line);padding:12px}
+ .stat:nth-child(2){border-left:0}.stat:nth-child(3),.stat:nth-child(4){border-bottom:0}
+ .utility{grid-template-columns:1fr}.clockbox{padding:12px 15px}
+ .section-head{margin:32px 0 12px}.section-head h2{font-size:27px}
+ .grid{grid-template-columns:1fr;gap:9px}
+ .card{grid-template-columns:112px minmax(0,1fr);min-height:104px}
+ .thumb{min-height:104px;height:100px}
+ .cardbody{min-height:104px;padding:10px}
+ .cardtext b{font-size:16px}.cardtext small{font-size:12px}
+}
+@media(max-width:380px){.card{grid-template-columns:96px minmax(0,1fr)}.thumb{min-height:100px}.cardbody{padding:8px}.cardtext b{font-size:14px}}
+
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="topin">
+  <a class="brand" href="#top" aria-label="الموسوعة الإسلامية">
+   <img src="brand/icon-192.png" alt="" width="43" height="43">
+   <span><strong>القرءان الكريم</strong><small>واجهة رقمية بديلة</small></span>
+  </a>
+  <label class="search" aria-label="البحث في أبواب الموسوعة">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+   <input id="search" type="search" placeholder="ابحث في أقسام الموسوعة..." autocomplete="off">
+  </label>
+  <div class="actions">
+   <button class="iconbtn" id="themeBtn" type="button" aria-label="تبديل الإضاءة" title="تبديل الإضاءة">
+    <svg viewBox="0 0 24 24"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4m0-12.8L17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="4"/></svg>
+   </button>
+   <a class="app-link" href="https://samisaleh875-ai.github.io/apps/" target="_blank" rel="noopener"><span>التطبيق الرسمي</span> ↗</a>
+  </div>
+ </div>
+</header>
+<main class="wrap" id="top">
+ <section class="hero" aria-label="مقدمة الموسوعة">
+  <div class="hero-copy">
+   <span class="eyebrow">منظومة واحدة للقرءان والعلوم الشرعية</span>
+   <h1>القرءان الكريم<br>وعلومه ومعارفه</h1>
+   <div class="hero-sub">أبواب العلم والعبادة في تجربة رقمية واحدة</div>
+   <p class="hero-desc">تصفّح المصحف والتفسير والحديث والأذكار والسيرة والمكتبة، وانتقل مباشرة إلى الأقسام الموجودة في الموسوعة.</p>
+   <div class="hero-buttons">
+    <a class="btn primary" href="https://samisaleh875-ai.github.io/quran/" target="_blank" rel="noopener">ابدأ من المصحف ←</a>
+    <a class="btn secondary" href="#doors">استكشف الأبواب</a>
+   </div>
+  </div>
+  <div class="hero-art">
+   <img src="brand/hero.webp" alt="الصورة الرئيسية للواجهة التجريبية" fetchpriority="high">
+   <div class="art-label"><b>معرفةٌ تُقرأ.. وأثرٌ يبقى</b><span>التصميم البديل — معاينة</span></div>
+  </div>
+ </section>
+ <section class="stats" aria-label="إحصاءات المصحف">
+  <div class="stat"><b>١١٤</b><span>سورة قرآنية</span></div>
+  <div class="stat"><b>٦٢٣٦</b><span>آية كريمة</span></div>
+  <div class="stat"><b>٢٤</b><span>بابًا في الصفحة الحالية</span></div>
+  <div class="stat"><b>٢٤٦</b><span>قارئًا</span></div>
+ </section>
+ <section class="utility" aria-label="الوقت والأبواب السريعة">
+  <div class="clockbox"><div><small>الوقت الآن</small><div class="clock" id="clock">--:--:--</div><div class="date" id="date">—</div></div><span style="font-size:30px;color:var(--gold)">◷</span></div>
+  <nav class="quickbox" aria-label="أبواب سريعة">
+   <a class="quick" href="https://samisaleh875-ai.github.io/quran/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 5 0 8 2 3-2 5-3 8-2v14c-3-1-5 0-8 2-3-2-5-3-8-2z"/><path d="M12 7v14"/></svg>المصحف</a>
+   <a class="quick" href="https://samisaleh875-ai.github.io/prayer-times/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>المواقيت</a>
+   <a class="quick" href="https://samisaleh875-ai.github.io/adhkar/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 5a7 7 0 1 0 6 0"/><circle cx="9" cy="3" r="1.5"/><circle cx="15" cy="3" r="1.5"/></svg>الأذكار</a>
+   <a class="quick" href="https://samisaleh875-ai.github.io/radio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10m10-10a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16m16-16a11 11 0 0 1 0 16"/></svg>الإذاعة</a>
+   <a class="quick" href="https://samisaleh875-ai.github.io/maktaba/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 5h5v15H4zM10 4h5v16h-5zM16 6l4 1v13h-4z"/></svg>المكتبة</a>
+  </nav>
+ </section>
+ <section id="doors">
+  <div class="section-head"><div><h2>أبواب الموسوعة</h2><p>الأقسام نفسها الموجودة في الصفحة الرئيسية للموقع.</p></div><span class="count" id="count">٢٤ بابًا</span></div>
+  <div class="filters" role="group" aria-label="تصفية أبواب الموسوعة">
+   <button class="filter" data-filter="all" aria-pressed="true">كل الأبواب</button>
+   <button class="filter" data-filter="wahi" aria-pressed="false">الوحي والعلم</button>
+   <button class="filter" data-filter="ibada" aria-pressed="false">العبادة والذكر</button>
+   <button class="filter" data-filter="fiqh" aria-pressed="false">الفقه والسيرة</button>
+   <button class="filter" data-filter="marifa" aria-pressed="false">المعرفة والمكتبة</button>
+   <button class="filter" data-filter="mujtama" aria-pressed="false">الأسرة والمجتمع</button>
+   <button class="filter" data-filter="mawsu" aria-pressed="false">الموسوعة والأدوات</button>
+  </div>
+  <div class="grid" id="grid">
+   <a class="card" data-group="wahi" data-name="القرءان الكريم المصحف كاملًا بروايات متعددة" href="https://samisaleh875-ai.github.io/quran/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/quran.webp" alt="القرءان الكريم" loading="lazy"></div><div class="cardbody"><span class="cicon">۞</span><span class="cardtext"><b>القرءان الكريم</b><small>المصحف كاملًا بروايات متعددة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="wahi" data-name="التفسير أشهر التفاسير الموثقة" href="https://samisaleh875-ai.github.io/tafsir.html" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/tafsir.webp" alt="التفسير" loading="lazy"></div><div class="cardbody"><span class="cicon">۩</span><span class="cardtext"><b>التفسير</b><small>أشهر التفاسير الموثقة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="wahi" data-name="علوم القرءان التجويد والقراءات وعلومه" href="https://samisaleh875-ai.github.io/ulum/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/ulum.webp" alt="علوم القرءان" loading="lazy"></div><div class="cardbody"><span class="cicon">✧</span><span class="cardtext"><b>علوم القرءان</b><small>التجويد والقراءات وعلومه</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="wahi" data-name="الحديث الشريف أحاديث صحيحة وشروحها" href="https://samisaleh875-ai.github.io/hadith" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/hadith.webp" alt="الحديث الشريف" loading="lazy"></div><div class="cardbody"><span class="cicon">۞</span><span class="cardtext"><b>الحديث الشريف</b><small>أحاديث صحيحة وشروحها</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="wahi" data-name="موسوعة العلماء تراث وسير أعلام الأمة" href="https://samisaleh875-ai.github.io/ulama/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/ulama.webp" alt="موسوعة العلماء" loading="lazy"></div><div class="cardbody"><span class="cicon">✥</span><span class="cardtext"><b>موسوعة العلماء</b><small>تراث وسير أعلام الأمة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="wahi" data-name="موسوعة الشيوخ تعريفات ودروس وفتاوى العلماء" href="https://samisaleh875-ai.github.io/shuyukh/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/shuyukh.webp" alt="موسوعة الشيوخ" loading="lazy"></div><div class="cardbody"><span class="cicon">✦</span><span class="cardtext"><b>موسوعة الشيوخ</b><small>تعريفات ودروس وفتاوى العلماء</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="ibada" data-name="مواقيت الصلاة مواقيت دقيقة حسب موقعك" href="https://samisaleh875-ai.github.io/prayer-times/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/prayer.webp" alt="مواقيت الصلاة" loading="lazy"></div><div class="cardbody"><span class="cicon">◷</span><span class="cardtext"><b>مواقيت الصلاة</b><small>مواقيت دقيقة حسب موقعك</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="ibada" data-name="الأذكار أذكار اليوم والليلة وذكر الله" href="https://samisaleh875-ai.github.io/adhkar/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/adhkar.webp" alt="الأذكار" loading="lazy"></div><div class="cardbody"><span class="cicon">❋</span><span class="cardtext"><b>الأذكار</b><small>أذكار اليوم والليلة وذكر الله</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="ibada" data-name="الرقية الشرعية رقية بالقرءان والسنة" href="https://samisaleh875-ai.github.io/ruqya.html" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/ruqya.webp" alt="الرقية الشرعية" loading="lazy"></div><div class="cardbody"><span class="cicon">◇</span><span class="cardtext"><b>الرقية الشرعية</b><small>رقية بالقرءان والسنة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="ibada" data-name="إذاعات القرءان بث مباشر لأشهر الإذاعات" href="https://samisaleh875-ai.github.io/radio/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/radioquran.webp" alt="إذاعات القرءان" loading="lazy"></div><div class="cardbody"><span class="cicon">◉</span><span class="cardtext"><b>إذاعات القرءان</b><small>بث مباشر لأشهر الإذاعات</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="ibada" data-name="التسميع استمع للقرءان بصوت كبار القراء" href="https://samisaleh875-ai.github.io/muraja3a/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/tasmi3.webp" alt="التسميع" loading="lazy"></div><div class="cardbody"><span class="cicon">♫</span><span class="cardtext"><b>التسميع</b><small>استمع للقرءان بصوت كبار القراء</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="fiqh" data-name="الفقه الإسلامي أحكام العبادات والمعاملات" href="https://samisaleh875-ai.github.io/fatawa/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/fiqh.webp" alt="الفقه الإسلامي" loading="lazy"></div><div class="cardbody"><span class="cicon">⚖</span><span class="cardtext"><b>الفقه الإسلامي</b><small>أحكام العبادات والمعاملات</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="fiqh" data-name="السيرة النبوية حياة الرسول وسير الصحابة" href="https://samisaleh875-ai.github.io/seera/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/seera.webp" alt="السيرة النبوية" loading="lazy"></div><div class="cardbody"><span class="cicon">◎</span><span class="cardtext"><b>السيرة النبوية</b><small>حياة الرسول ﷺ وسير الصحابة</small></span><span class="arrow">‹</span></div></a>
+   <div class="card" data-group="marifa" data-name="التقويم الإسلامي التواريخ الهجرية والمناسبات"><div class="thumb"><img src="cards-img/calendar.webp" alt="التقويم الإسلامي" loading="lazy"></div><div class="cardbody"><span class="cicon">▦</span><span class="cardtext"><b>التقويم الإسلامي</b><small>التواريخ الهجرية والمناسبات</small></span><span class="status">قريبًا</span></div></div>
+   <a class="card" data-group="marifa" data-name="المكتبة الإسلامية كتب للتحميل المباشر" href="https://samisaleh875-ai.github.io/maktaba/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/maktaba.webp" alt="المكتبة الإسلامية" loading="lazy"></div><div class="cardbody"><span class="cicon">▤</span><span class="cardtext"><b>المكتبة الإسلامية</b><small>كتب للتحميل المباشر</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="marifa" data-name="المقالات والدراسات بحوث ومقالات موثقة" href="https://samisaleh875-ai.github.io/tadabbur/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/articles.webp" alt="المقالات والدراسات" loading="lazy"></div><div class="cardbody"><span class="cicon">▧</span><span class="cardtext"><b>المقالات والدراسات</b><small>بحوث ومقالات موثقة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="marifa" data-name="الدروس والمحاضرات دروس مرئية ومسموعة" href="https://samisaleh875-ai.github.io/learn/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/lectures.webp" alt="الدروس والمحاضرات" loading="lazy"></div><div class="cardbody"><span class="cicon">▷</span><span class="cardtext"><b>الدروس والمحاضرات</b><small>دروس مرئية ومسموعة</small></span><span class="arrow">‹</span></div></a>
+   <div class="card" data-group="mujtama" data-name="الأسرة والمجتمع التربية والأخلاق والحياة"><div class="thumb"><img src="cards-img/family.webp" alt="الأسرة والمجتمع" loading="lazy"></div><div class="cardbody"><span class="cicon">♡</span><span class="cardtext"><b>الأسرة والمجتمع</b><small>التربية والأخلاق والحياة</small></span><span class="status">قريبًا</span></div></div>
+   <a class="card" data-group="mujtama" data-name="ركن الأطفال تعليم القرءان والقيم الإسلامية" href="https://samisaleh875-ai.github.io/kids/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/kids.webp" alt="ركن الأطفال" loading="lazy"></div><div class="cardbody"><span class="cicon">✿</span><span class="cardtext"><b>ركن الأطفال</b><small>تعليم القرءان والقيم الإسلامية</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="mawsu" data-name="الموسوعة الإسلامية معارف إسلامية متنوعة" href="https://samisaleh875-ai.github.io/mawsu/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/encyclopedia.webp" alt="الموسوعة الإسلامية" loading="lazy"></div><div class="cardbody"><span class="cicon">✧</span><span class="cardtext"><b>الموسوعة الإسلامية</b><small>معارف إسلامية متنوعة</small></span><span class="arrow">‹</span></div></a>
+   <div class="card" data-group="mawsu" data-name="أدوات إسلامية حاسبات ومساعدات متنوعة"><div class="thumb"><img src="cards-img/tools.webp" alt="أدوات إسلامية" loading="lazy"></div><div class="cardbody"><span class="cicon">⚙</span><span class="cardtext"><b>أدوات إسلامية</b><small>حاسبات ومساعدات متنوعة</small></span><span class="status">قريبًا</span></div></div>
+   <a class="card" data-group="mawsu" data-name="الراديو الإسلامي بث مباشر لإذاعات ومحاضرات متنوعة" href="https://samisaleh875-ai.github.io/radio/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/radioislamic.webp" alt="الراديو الإسلامي" loading="lazy"></div><div class="cardbody"><span class="cicon">◉</span><span class="cardtext"><b>الراديو الإسلامي</b><small>بث مباشر لإذاعات ومحاضرات متنوعة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="mawsu" data-name="معالم إسلامية أعلام وأماكن من القرءان والسيرة" href="https://samisaleh875-ai.github.io/alam/" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/landmarks.webp" alt="معالم إسلامية" loading="lazy"></div><div class="cardbody"><span class="cicon">⌂</span><span class="cardtext"><b>معالم إسلامية</b><small>أعلام وأماكن من القرءان والسيرة</small></span><span class="arrow">‹</span></div></a>
+   <a class="card" data-group="mawsu" data-name="التطبيق الرسمي نسخة الأندرويد بلا إعلانات" href="https://samisaleh875-ai.github.io/apps" target="_blank" rel="noopener"><div class="thumb"><img src="cards-img/app.webp" alt="التطبيق الرسمي" loading="lazy"></div><div class="cardbody"><span class="cicon">▣</span><span class="cardtext"><b>التطبيق الرسمي</b><small>نسخة الأندرويد بلا إعلانات</small></span><span class="arrow">‹</span></div></a>
+  </div>
+  <p class="empty" id="empty">لا توجد أقسام مطابقة. غيّر كلمة البحث أو اختر «كل الأبواب».</p>
+ </section>
+ <footer class="footer">
+  <p class="sadaqa">صدقة جارية عن سامي صالح ووالديه وإخوته، تقبّل الله منهم.</p>
+  <small>© ٢٠٢٦ سامي صالح — واجهة تجريبية مستقلة، لا تغيّر الموقع الرسمي.</small>
+  <nav class="footerlinks" aria-label="روابط الموقع">
+   <a href="https://samisaleh875-ai.github.io/about/" target="_blank" rel="noopener">عن الموقع</a>
+   <a href="https://samisaleh875-ai.github.io/sections/" target="_blank" rel="noopener">الأقسام</a>
+   <a href="https://samisaleh875-ai.github.io/favorites/" target="_blank" rel="noopener">المفضلة</a>
+   <a href="https://samisaleh875-ai.github.io/privacy/" target="_blank" rel="noopener">الخصوصية</a>
+   <a href="https://samisaleh875-ai.github.io/terms/" target="_blank" rel="noopener">الشروط</a>
+   <a href="https://samisaleh875-ai.github.io/copyright/" target="_blank" rel="noopener">حقوق الملكية</a>
+  </nav>
+ </footer>
+</main>
+<script>
+(function(){
+ const search=document.getElementById('search');
+ const cards=Array.from(document.querySelectorAll('.card'));
+ const filters=Array.from(document.querySelectorAll('[data-filter]'));
+ const count=document.getElementById('count');
+ const empty=document.getElementById('empty');
+ let active='all';
+ const normalize=s=>String(s||'').toLocaleLowerCase('ar').replace(/[\u064B-\u065F\u0670]/g,'').trim();
+ function render(){
+  const q=normalize(search.value);let visible=0;
+  cards.forEach(card=>{
+   const group=card.dataset.group;
+   const matchGroup=active==='all'||group===active;
+   const matchText=!q||normalize(card.dataset.name).includes(q);
+   const show=matchGroup&&matchText;
+   card.hidden=!show;if(show)visible++;
+  });
+  filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===active)));
+  count.textContent=new Intl.NumberFormat('ar-EG').format(visible)+' بابًا';
+  empty.classList.toggle('show',visible===0);
+ }
+ search.addEventListener('input',render);
+ filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;render()}));
+ document.getElementById('themeBtn').addEventListener('click',()=>{
+  const light=document.documentElement.dataset.theme!=='light';
+  document.documentElement.dataset.theme=light?'light':'dark';
+  document.body.style.background=light?'linear-gradient(180deg,#eef3f8,#e5edf5)':'';
+  document.body.style.color=light?'#12263e':'';
+  document.querySelectorAll('.card,.clockbox,.quickbox,.footer,.top,.hero-copy').forEach(el=>{
+   el.style.background=light?'rgba(255,255,255,.94)':'';
+   el.style.color=light?'#12263e':'';
+  });
+ });
+ function tick(){
+  const now=new Date();
+  document.getElementById('clock').textContent=new Intl.DateTimeFormat('ar-EG',{hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(now);
+  document.getElementById('date').textContent=new Intl.DateTimeFormat('ar-EG-u-ca-islamic',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now)+' · '+new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(now);
+ }
+ tick();setInterval(tick,1000);render();
+})();
+</script>
+</body>
+</html>
