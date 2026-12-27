@@ -119,9 +119,28 @@ html[data-theme=teal]{--navy:#092827;--navy2:#0b3734;--blue:#13564e;--gold:#d9c9
  .footer-metric b{font-size:18px}
 }
 @media(max-width:390px){.card{min-height:142px}.card-art{height:96px}.card-copy b{font-size:12px}.footer-links a{font-size:11px}}
+</style><style id="mobile-reference-header">
+.mobile-brand,.mobile-tools{display:none}
+@media(max-width:760px){
+ .topbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"tools brand login" "nav nav nav" "search search search";align-items:center;gap:6px;padding:7px 9px}
+ .top-actions{display:none}
+ .mobile-tools{grid-area:tools;display:flex;gap:5px;align-items:center}
+ .mobile-tools button{width:38px;height:39px;border:1px solid #d8b96e;border-radius:13px;background:linear-gradient(145deg,#123958,#061a30);color:#ffe5a2;font-size:20px}
+ .mobile-brand{grid-area:brand;display:flex;justify-content:center;align-items:center;gap:7px;min-width:0;color:#ffe6a7;text-align:right}
+ .mobile-brand b{display:block;font-size:17px;white-space:nowrap;line-height:1.35}
+ .mobile-brand small{display:block;font-size:10px;color:#b8c8d7;white-space:nowrap}
+ .mobile-emblem{width:39px;height:39px;display:grid;place-items:center;border:1px solid #d8b96e;border-radius:50%;font-size:28px;line-height:1}
+ .login{grid-area:login;min-width:47px;width:47px;height:40px;font-size:0;border-radius:13px}
+ .login span{font-size:0}
+ .login:before{content:"♙";font-size:23px;color:#f5d68d}
+ .nav{grid-area:nav;order:initial;flex-basis:auto;width:100%;display:flex;padding:5px 0 0;border-top:1px solid #d9b66d33}
+ .search{grid-area:search;order:initial;flex-basis:auto;width:100%;max-width:none;height:45px;margin-top:1px}
+ .mic{display:none}
+ .menu-btn{display:none}
+}
 </style></head>
 <body><div class="site">
-<header class="topbar">
+<header class="topbar" id="top">
 <button class="login" id="login">♙ <span data-ar="دخول" data-en="Sign in">دخول</span></button>
 <label class="search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="ابحث في الموسوعة..." aria-label="ابحث في الموسوعة"></label>
 <button class="mic" id="mic" aria-label="بحث صوتي"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4m-4 0h8"/></svg></button>
@@ -131,7 +150,7 @@ html[data-theme=teal]{--navy:#092827;--navy2:#0b3734;--blue:#13564e;--gold:#d9c9
 <a href="https://samisaleh875-ai.github.io/prayer-times/"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-7h14v7M3 10l9-7 9 7zM9 13v7m6-7v7"/></svg><span data-ar="مواقيت الصلاة" data-en="Prayer times">مواقيت الصلاة</span></a>
 <a href="https://samisaleh875-ai.github.io/adhkar/"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v2m0 12v2M4 12h2m12 0h2M8 8l8 8"/></svg><span data-ar="الأذكار" data-en="Adhkar">الأذكار</span></a>
 </nav>
-<div class="top-actions"><button class="circle-btn" id="themeBtn" aria-label="الألوان">◉</button><button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button></div>
+<div class="top-actions"><button class="circle-btn" id="themeBtn" aria-label="الألوان">◉</button><button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button></div><div class="mobile-brand"><span class="mobile-emblem">۞</span><span><b>جَنَّةُ القُرءَانِ</b><small>الموسوعة الإسلامية الشاملة</small></span></div><div class="mobile-tools"><button type="button" id="mobileDownload" aria-label="التطبيق">↓</button><button type="button" id="mobilePalette" aria-label="الألوان">◉</button><button type="button" id="mobileLanguage" aria-label="اللغة">◎</button></div>
 </header>
 <main>
 <section class="hero">
@@ -224,7 +243,7 @@ document.getElementById('langBtn').addEventListener('click',()=>{
  document.querySelectorAll('.nav a span').forEach((el,i)=>el.textContent=lang==='ar'?['الإذاعة','التلاوات','مواقيت الصلاة','الأذكار'][i]:['Radio','Recitations','Prayer times','Adhkar'][i]);
  search.placeholder=lang==='ar'?'ابحث في أبواب الموسوعة...':'Search the encyclopedia...';
 });
-document.getElementById('login').addEventListener('click',()=>note('تسجيل الدخول غير مفعّل في النسخة التجريبية'));
+document.getElementById('login').addEventListener('click',()=>note('تسجيل الدخول غير مفعّل في النسخة التجريبية'));\ndocument.getElementById('mobileDownload').addEventListener('click',()=>document.getElementById('appBtn').click());document.getElementById('mobilePalette').addEventListener('click',()=>document.getElementById('themeBtn').click());document.getElementById('mobileLanguage').addEventListener('click',()=>document.getElementById('langBtn').click());
 document.getElementById('mic').addEventListener('click',()=>note('البحث الصوتي غير مفعّل في النسخة التجريبية'));
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('cards').scrollIntoView({behavior:'smooth'}));
 document.getElementById('appBtn').addEventListener('click',()=>{bump('downloads','downloadCount');window.open('https://samisaleh875-ai.github.io/apps/','_blank','noopener')});
