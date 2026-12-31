@@ -1,0 +1,495 @@
+{
+  "version": "2.0.0",
+  "count": 61,
+  "source": "قائمة الأبواب المستخرجة للقراءة فقط من الصفحة الرئيسية الرسمية",
+  "doors": [
+    {
+      "id": 1,
+      "title": "موسوعة الشيوخ",
+      "href": "https://samisaleh875-ai.github.io/shuyukh/",
+      "description": "ابحث عن الشيوخ والخطب والدروس والسلاسل العلمية والكتب…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/24.webp",
+      "category": "scholars"
+    },
+    {
+      "id": 2,
+      "title": "موسوعة العلماء",
+      "href": "https://samisaleh875-ai.github.io/ulama/",
+      "description": "تعرّف على تراجم العلماء والقراء والدعاة، واستعرض سيرهم…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/23.webp",
+      "category": "scholars"
+    },
+    {
+      "id": 3,
+      "title": "الموسوعة",
+      "href": "https://samisaleh875-ai.github.io/mawsu/",
+      "description": "استكشف التعريفات والمصطلحات الإسلامية في علوم القرآن…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/29.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 4,
+      "title": "القرآن الكريم",
+      "href": "https://samisaleh875-ai.github.io/quran/",
+      "description": "سور المصحف الـ١١٤ بالرسم العثماني، مع فهرس السور وعدد…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/06.webp",
+      "category": "quran"
+    },
+    {
+      "id": 5,
+      "title": "التفسير",
+      "href": "https://samisaleh875-ai.github.io/tafsir/",
+      "description": "اقرأ آيات القرآن الكريم مع تفسير الميسر وتفسير السعدي…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/02.webp",
+      "category": "quran"
+    },
+    {
+      "id": 6,
+      "title": "أطلس جَنَّة",
+      "href": "https://samisaleh875-ai.github.io/atlas/",
+      "description": "استكشف خرائط موضوعية تفاعلية لسور القرآن الكريم، وتنقل…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/01.webp",
+      "category": "quran"
+    },
+    {
+      "id": 7,
+      "title": "التجويد",
+      "href": "https://samisaleh875-ai.github.io/tajweed/",
+      "description": "تعلم أبواب التجويد وأحكام التلاوة ومخارج الحروف وصفاتها…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/05.webp",
+      "category": "quran"
+    },
+    {
+      "id": 8,
+      "title": "القراءات",
+      "href": "https://samisaleh875-ai.github.io/qiraat/",
+      "description": "استعرض نص القرآن بالروايات القرآنية المتاحة، وتعرّف على…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/04.webp",
+      "category": "quran"
+    },
+    {
+      "id": 9,
+      "title": "علوم القرآن",
+      "href": "https://samisaleh875-ai.github.io/ulum/",
+      "description": "تعرّف على علوم القرآن ومباحثه، ومنها المكي والمدني وأسباب…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/03.webp",
+      "category": "quran"
+    },
+    {
+      "id": 10,
+      "title": "أسباب النزول",
+      "href": "https://samisaleh875-ai.github.io/asbab/",
+      "description": "تعرّف على أسباب نزول الآيات القرآنية من كتاب أسباب النزول…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/07.webp",
+      "category": "quran"
+    },
+    {
+      "id": 11,
+      "title": "القرّاء",
+      "href": "https://samisaleh875-ai.github.io/qurra/",
+      "description": "تعرّف على قراء القرآن الكريم وتلاواتهم، وانتقل إلى المصحف…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/09.webp",
+      "category": "quran"
+    },
+    {
+      "id": 12,
+      "title": "السيرة النبوية",
+      "href": "https://samisaleh875-ai.github.io/seera/",
+      "description": "تعرّف على المحطات والأحداث الرئيسية في السيرة النبوية…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/22.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 13,
+      "title": "الحديث الشريف",
+      "href": "https://samisaleh875-ai.github.io/hadith/",
+      "description": "تصفح مجموعات الحديث الشريف، وابحث في المتون وأرقام…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/21.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 14,
+      "title": "المكتبة الإسلامية",
+      "href": "https://samisaleh875-ai.github.io/maktaba/",
+      "description": "تصفح مكتبة الكتب الإسلامية في التفسير والحديث والفقه…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/52.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 15,
+      "title": "الفقه الإسلامي",
+      "href": "https://samisaleh875-ai.github.io/fiqh/",
+      "description": "تعرّف على أبواب الفقه الإسلامي ومسائله وأحكامه، واستعرض…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/36.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 16,
+      "title": "فتاوى موثقة",
+      "href": "https://samisaleh875-ai.github.io/fatawa/",
+      "description": "تصفح أرشيف الفتاوى المنقولة من دار الإفتاء المصرية، وابحث…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/33.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 17,
+      "title": "جهات الفتوى الرسمية",
+      "href": "https://samisaleh875-ai.github.io/fatwa/",
+      "description": "تعرّف على جهات الفتوى الرسمية حسب البلدان، واستعرض بيانات…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/34.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 18,
+      "title": "أسماء الله الحسنى",
+      "href": "https://samisaleh875-ai.github.io/asma/",
+      "description": "تعرّف على أسماء الله الحسنى ومعانيها، وتصفح الأسماء وشروح…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/16.webp",
+      "category": "worship"
+    },
+    {
+      "id": 19,
+      "title": "الأذكار والأدعية",
+      "href": "https://samisaleh875-ai.github.io/adhkar/",
+      "description": "تصفح أذكار الصباح والمساء والنوم والصلاة وغيرها، مع نصوص…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/38.webp",
+      "category": "worship"
+    },
+    {
+      "id": 20,
+      "title": "أدعية الأنبياء",
+      "href": "https://samisaleh875-ai.github.io/ad3iya/",
+      "description": "اقرأ أدعية الأنبياء الواردة في القرآن الكريم بالنص…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/42.webp",
+      "category": "worship"
+    },
+    {
+      "id": 21,
+      "title": "تفسير الآية",
+      "href": "https://samisaleh875-ai.github.io/ayah/",
+      "description": "انتقل إلى تفسير القرآن الكريم لقراءة الآيات ومعانيها في…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/10.webp",
+      "category": "quran"
+    },
+    {
+      "id": 22,
+      "title": "فهرس السور",
+      "href": "https://samisaleh875-ai.github.io/surah/",
+      "description": "تصفح سور القرآن الكريم الـ١١٤ بالترتيب، وتعرّف على أسماء…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/11.webp",
+      "category": "quran"
+    },
+    {
+      "id": 23,
+      "title": "خريطة المصحف",
+      "href": "https://samisaleh875-ai.github.io/map/",
+      "description": "استكشف خريطة سور القرآن الكريم، وتعرّف على تصنيف السور…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/12.webp",
+      "category": "quran"
+    },
+    {
+      "id": 24,
+      "title": "لطائف لغوية",
+      "href": "https://samisaleh875-ai.github.io/lugha/",
+      "description": "تعرّف على الفروق اللغوية بين الكلمات المتقاربة في القرآن…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/13.webp",
+      "category": "quran"
+    },
+    {
+      "id": 25,
+      "title": "ورقة حفظ ومراجعة",
+      "href": "https://samisaleh875-ai.github.io/moallem/",
+      "description": "أنشئ ورقة من المصحف لتنظيم حفظ الآيات ومراجعتها، مع…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/14.webp",
+      "category": "quran"
+    },
+    {
+      "id": 26,
+      "title": "معجم كلمات القرآن",
+      "href": "https://samisaleh875-ai.github.io/m3jam/",
+      "description": "ابحث عن كلمات القرآن الكريم وجذورها، واستعرض مشتقاتها في…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/15.webp",
+      "category": "quran"
+    },
+    {
+      "id": 27,
+      "title": "وصايا نبوية",
+      "href": "https://samisaleh875-ai.github.io/wasaya/",
+      "description": "تعرّف على وصايا نبوية مختارة في بطاقات مختصرة، مع النصوص…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/57.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 28,
+      "title": "الأدوات الإسلامية",
+      "href": "https://samisaleh875-ai.github.io/adawat/",
+      "description": "استخدم الأدوات الإسلامية اليومية لمعرفة مواقيت الصلاة…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/58.webp",
+      "category": "worship"
+    },
+    {
+      "id": 29,
+      "title": "حاسبة الميراث",
+      "href": "https://samisaleh875-ai.github.io/irth/",
+      "description": "تعرّف على أحكام الميراث والفروض والتعصيب والحجب، واستخدم…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/59.webp",
+      "category": "worship"
+    },
+    {
+      "id": 30,
+      "title": "المفضلة",
+      "href": "https://samisaleh875-ai.github.io/favorites/",
+      "description": "استعرض الأقسام والآيات والملاحظات التي حفظتها على جهازك…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/61.webp",
+      "category": "tools"
+    },
+    {
+      "id": 31,
+      "title": "مواقع إسلامية مفيدة",
+      "href": "https://samisaleh875-ai.github.io/sites/",
+      "description": "تعرّف على مواقع إسلامية متخصصة في القرآن والتفسير والتلاوة…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/62.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 32,
+      "title": "ابحث بمشكلتك",
+      "href": "https://samisaleh875-ai.github.io/problems/",
+      "description": "عن الآيات المرتبطة بموضوعات الحياة والمشاعر والمواقف…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/63.webp",
+      "category": "quran"
+    },
+    {
+      "id": 33,
+      "title": "تقويم السيرة",
+      "href": "https://samisaleh875-ai.github.io/sira/",
+      "description": "أحداث السيرة النبوية بترتيبها الزمني بالتواريخ الهجرية والميلادية.",
+      "image": "",
+      "category": "knowledge"
+    },
+    {
+      "id": 34,
+      "title": "مقالات جَنَّة",
+      "href": "https://samisaleh875-ai.github.io/maqalat/",
+      "description": "عشرون مقالًا موثقة في حفظ القرءان والتجويد والأذكار والرقية والزكاة.",
+      "image": "",
+      "category": "knowledge"
+    },
+    {
+      "id": 35,
+      "title": "المصادر والحقوق",
+      "href": "https://samisaleh875-ai.github.io/rights/",
+      "description": "مصادر المحتوى وتراخيصه: النص والتلاوات والتفسير والحديث.",
+      "image": "",
+      "category": "knowledge"
+    },
+    {
+      "id": 36,
+      "title": "آية الأسبوع",
+      "href": "https://samisaleh875-ai.github.io/ayah-week/",
+      "description": "اقرأ آية الأسبوع مع تفسيرها وسؤال للتدبر، واستعرض أرشيف…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/17.webp",
+      "category": "quran"
+    },
+    {
+      "id": 37,
+      "title": "شجرة الحفظ",
+      "href": "https://samisaleh875-ai.github.io/hifz/",
+      "description": "تابع مسار حفظ القرآن الكريم وسجل تقدمك، وانتقل إلى أدوات…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/18.webp",
+      "category": "quran"
+    },
+    {
+      "id": 38,
+      "title": "التسميع",
+      "href": "https://samisaleh875-ai.github.io/muraja3a/",
+      "description": "تابع مراجعة الآيات التي حفظتها، واستفد من نظام التكرار…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/19.webp",
+      "category": "quran"
+    },
+    {
+      "id": 39,
+      "title": "ختمة العائلة",
+      "href": "https://samisaleh875-ai.github.io/khatma/",
+      "description": "وزع أجزاء القرآن الكريم على أفراد الأسرة، وتابع إنجاز…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/20.webp",
+      "category": "life"
+    },
+    {
+      "id": 40,
+      "title": "قصص الأنبياء",
+      "href": "https://samisaleh875-ai.github.io/qasas/",
+      "description": "تعرّف على قصص الأنبياء الواردة في القرآن الكريم، واستعرض…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/25.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 41,
+      "title": "رجال حول الرسول",
+      "href": "https://samisaleh875-ai.github.io/rijal/",
+      "description": "تعرّف على أصحاب النبي محمد ﷺ، واستعرض تراجمهم وحلقات…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/27.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 42,
+      "title": "أعلام وأماكن القرآن",
+      "href": "https://samisaleh875-ai.github.io/alam/",
+      "description": "الأعلام والأماكن الواردة في القرآن وآيات كل اسم ومكان",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/28.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 43,
+      "title": "المقالات والدراسات",
+      "href": "https://samisaleh875-ai.github.io/articles/",
+      "description": "اقرأ المقالات والدراسات المعرفية في الموضوعات الإسلامية…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/31.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 44,
+      "title": "الدروس والمحاضرات",
+      "href": "https://samisaleh875-ai.github.io/durus/",
+      "description": "تصفح الدروس المرئية والمسموعة والسلاسل العلمية…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/32.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 45,
+      "title": "مواقيت الصلاة",
+      "href": "https://samisaleh875-ai.github.io/prayer-times/",
+      "description": "اعرف مواقيت الصلوات اليومية حسب مدينتك، وتابع الصلاة…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/40.webp",
+      "category": "worship"
+    },
+    {
+      "id": 46,
+      "title": "معالم إسلامية",
+      "href": "https://samisaleh875-ai.github.io/ma3alim/",
+      "description": "استكشف المعالم الإسلامية والمساجد والقباب والأماكن…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/35.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 47,
+      "title": "الأربعون النووية",
+      "href": "https://samisaleh875-ai.github.io/nawawi/",
+      "description": "اقرأ أحاديث الأربعين النووية بنصوصها، وتصفح الأحاديث…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/37.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 48,
+      "title": "الرقية الشرعية",
+      "href": "https://samisaleh875-ai.github.io/ruqya/",
+      "description": "مواد الرقية الشرعية وما يرتبط بها من آيات وأذكار وأدعية موثقة",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/39.webp",
+      "category": "worship"
+    },
+    {
+      "id": 49,
+      "title": "آيات الصلاة والحفظ",
+      "href": "https://samisaleh875-ai.github.io/salahayat/",
+      "description": "استعرض الآيات المرتبطة بالصلاة والحفظ، وابحث حسب الموضوع…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/43.webp",
+      "category": "quran"
+    },
+    {
+      "id": 50,
+      "title": "إذاعات القرآن",
+      "href": "https://samisaleh875-ai.github.io/radio/",
+      "description": "استمع إلى إذاعات القرآن الكريم وتلاوات القراء من خلال…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/44.webp",
+      "category": "worship"
+    },
+    {
+      "id": 51,
+      "title": "الحج والعمرة",
+      "href": "https://samisaleh875-ai.github.io/manasik/",
+      "description": "تعرّف على خطوات الحج والعمرة مرتبة من الإحرام إلى التحلل…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/46.webp",
+      "category": "worship"
+    },
+    {
+      "id": 52,
+      "title": "مخطط رمضان",
+      "href": "https://samisaleh875-ai.github.io/ramadan/",
+      "description": "نظم عباداتك خلال شهر رمضان عبر مخطط يومي يتضمن خمس خطوات…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/45.webp",
+      "category": "worship"
+    },
+    {
+      "id": 53,
+      "title": "الزكاة والصدقة",
+      "href": "https://samisaleh875-ai.github.io/zakat/",
+      "description": "تعرّف على شروط وجوب الزكاة والنصاب والحول، واستخدم الحاسبة…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/47.webp",
+      "category": "worship"
+    },
+    {
+      "id": 54,
+      "title": "الجمعيات الخيرية",
+      "href": "https://samisaleh875-ai.github.io/charity/",
+      "description": "تعرّف على الجمعيات الخيرية والجهات المعنية بالصدقة والوقف…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/48.webp",
+      "category": "life"
+    },
+    {
+      "id": 55,
+      "title": "الأسرة والمجتمع",
+      "href": "https://samisaleh875-ai.github.io/usra/",
+      "description": "اقرأ الأدلة والموضوعات الأسرية والتربوية والاجتماعية…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/49.webp",
+      "category": "life"
+    },
+    {
+      "id": 56,
+      "title": "بوابة المهتدين الجدد",
+      "href": "https://samisaleh875-ai.github.io/muhtadi/",
+      "description": "تعرّف على خطوات التعلم الأساسية للمهتدين الجدد، مع الأدلة…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/50.webp",
+      "category": "life"
+    },
+    {
+      "id": 57,
+      "title": "أسئلة وأجوبة إسلامية",
+      "href": "https://samisaleh875-ai.github.io/qaall/",
+      "description": "ابحث في الأسئلة والأجوبة الإسلامية المصنفة حسب الموضوع…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/51.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 58,
+      "title": "الكتب",
+      "href": "https://samisaleh875-ai.github.io/books/",
+      "description": "تصفح الكتب الإسلامية المختارة في التفسير والحديث والفقه…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/53.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 59,
+      "title": "المكتبات والمصادر",
+      "href": "https://samisaleh875-ai.github.io/masader/",
+      "description": "استكشف المكتبات والمصادر الرقمية التي توفر الكتب والمراجع…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/54.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 60,
+      "title": "المتاحف الإسلامية",
+      "href": "https://samisaleh875-ai.github.io/heritage/",
+      "description": "استكشف المتاحف والمصادر التراثية، وتعرّف على المؤسسات…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/55.webp",
+      "category": "knowledge"
+    },
+    {
+      "id": 61,
+      "title": "ركن الأطفال",
+      "href": "https://samisaleh875-ai.github.io/kids/",
+      "description": "مساحة تعليمية للأطفال تضم مسارات التعلم والمصحف المعلم…",
+      "image": "https://samisaleh875-ai.github.io/assets/cards/260/56.webp",
+      "category": "life"
+    }
+  ]
+}
